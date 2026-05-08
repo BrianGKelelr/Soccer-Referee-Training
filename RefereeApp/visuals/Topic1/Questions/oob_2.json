@@ -1,0 +1,26 @@
+{
+    "ball": {
+        "position": {
+            "x": 69.84003448486328,
+            "y": 21.268278121948242
+        },
+        "velocity": {
+            "x": -17.91484832763672,
+            "y": -15.999040603637695
+        }
+    },
+    "boundaryMode": "open",
+    "players": [
+    ],
+    "simulationDurationSeconds": 4.0,
+    "view": {
+        "focusRegionNormalized": {
+            "height": 0.42,
+            "width": 0.48,
+            "x": 0.36,
+            "y": 0
+        },
+        "orientation": "vertical"
+    },
+    "windowTitle": "Question - Out of Bounds 2"
+}

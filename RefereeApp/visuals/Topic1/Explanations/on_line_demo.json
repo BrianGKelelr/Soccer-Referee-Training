@@ -1,0 +1,26 @@
+{
+    "ball": {
+        "position": {
+            "x": 51.029449462890625,
+            "y": 15.406736373901367
+        },
+        "velocity": {
+            "x": 7.965221405029297,
+            "y": -8.135795593261719
+        }
+    },
+    "boundaryMode": "open",
+    "players": [
+    ],
+    "simulationDurationSeconds": 4.0,
+    "view": {
+        "focusRegionNormalized": {
+            "height": 0.42,
+            "width": 0.48,
+            "x": 0.36,
+            "y": 0
+        },
+        "orientation": "vertical"
+    },
+    "windowTitle": "Field Testing App - Ball On Sideline Demo"
+}

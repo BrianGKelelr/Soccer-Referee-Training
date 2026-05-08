@@ -1,0 +1,26 @@
+{
+    "ball": {
+        "position": {
+            "x": 19.832412719726562,
+            "y": 13.69390869140625
+        },
+        "velocity": {
+            "x": 7.034749984741211,
+            "y": -7.469420433044434
+        }
+    },
+    "boundaryMode": "open",
+    "players": [
+    ],
+    "simulationDurationSeconds": 2.5,
+    "view": {
+        "focusRegionNormalized": {
+            "height": 0.44,
+            "width": 0.4,
+            "x": 0.08,
+            "y": 0
+        },
+        "orientation": "vertical"
+    },
+    "windowTitle": "Question - On Line 1"
+}
